@@ -1,64 +1,147 @@
-# 📅 ReservSaaS (إحجزلي.اونلاين - E7gezly.online)
+<div align="center">
+  <img src="images/logo_hq.png" alt="E7gezly.online Logo" width="190" />
 
-<p align="center">
-  <img src="images/logo_hq.png" alt="ReservSaaS Logo" width="200">
-</p>
+  <h1>📅 إحجزلي | E7gezly.online (ReservSaaS)</h1>
+  <p><strong>منصة سحابية متكاملة (SaaS) لإدارة الحجوزات، العيادات، قوائم الانتظار، وأتمتة الواتساب</strong></p>
+  <p><em>All-in-One Cloud SaaS Platform for Smart Bookings, Clinics, Live Queues & WhatsApp Automation</em></p>
 
-[**English Version Below**](#english-version)
+  <p>
+    <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8.0" />
+    <img src="https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+    <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/SignalR-Real--time-0078D4?style=for-the-badge" alt="SignalR" />
+    <img src="https://img.shields.io/badge/WhatsApp-Automation-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </p>
+
+  <p>
+    <a href="https://e7gezly.online"><strong>🌐 الموقع الرسمي</strong></a> ·
+    <a href="#-معرض-الصور-system-showcase"><strong>📷 الصور</strong></a> ·
+    <a href="#-جميع-مميزات-المنصة"><strong>🌟 المميزات</strong></a> ·
+    <a href="#-سجل-آخر-التحديثات"><strong>🆕 آخر التحديثات</strong></a> ·
+    <a href="#english-version"><strong>🇺🇸 English Version</strong></a>
+  </p>
+</div>
 
 ---
 
 ## 🇪🇬 النسخة العربية
 
-**إحجزلي.اونلاين (ReservSaaS)** هو منصة سحابية متكاملة كخدمة (SaaS) مصممة لإدارة الحجوزات والمواعيد والعملاء للمشاريع والأنشطة التجارية المختلفة (مثل الصالونات، العيادات، الملاعب، ومراكز التجميل). يوفر النظام لوحات تحكم ديناميكية وإدماج كامل مع تطبيق WhatsApp لإرسال التنبيهات التلقائية وتسهيل التواصل مع العملاء.
+**إحجزلي (E7gezly.online / ReservSaaS)** هو منصة سحابية متكاملة كخدمة (SaaS) مصممة لإدارة الحجوزات والمواعيد والعيادات والعملاء لمختلف الأنشطة التجارية (العيادات الطبية، الصالونات، مراكز التجميل، الملاعب، ومراكز الخدمات). يوفر النظام لوحات تحكم لحظية، سجلات طبية، شاشة انتظار حية، وأتمتة كاملة عبر WhatsApp.
 
-> 🔒 **ملاحظة أمنية:** هذا المستودع مخصص لتوثيق المشروع وشرح مميزاته للجمهور والمستثمرين، ولا يحتوي على الكود المصدري الفعلي للمشروع لحماية الملكية الفكرية.
+> 🔒 **ملاحظة أمنية:** هذا المستودع مخصص لتوثيق المشروع واستعراض مميزاته وصوره للجمهور والعملاء والمستثمرين، ولا يحتوي على الكود المصدري الفعلي للمشروع لحماية الملكية الفكرية.
 
 ---
 
-### 🌟 المميزات الرئيسية للمنصة
+### 📷 معرض الصور (System Showcase)
 
-#### 1. نظام الحجز الذكي والمرن
-* **تعدد الفروع والخدمات:** دعم كامل للأنشطة التي تمتلك عدة فروع، مع إمكانية ربط الخدمات بفروع معينة وتحديد أسعار ومدة مخصصة لكل خدمة.
-* **إدارة الموظفين والورديات:** توزيع العملاء على الموظفين المتاحين بناءً على تخصصاتهم وجدول عملهم اليومي.
-* **إدارة الإجازات والعطلات:** إمكانية حظر فترات معينة أو عطلات رسمية للموظفين أو الفروع لمنع الحجوزات الخاطئة.
+<div align="center">
+  <img src="images/hero-banner.jpg" alt="E7gezly.online Banner" width="100%" />
+</div>
 
-#### 2. لوحة تحكم الإدارة والمراقبة الفورية (Live Board)
-* **تحديث فوري (Real-time updates):** لوحة تحكم تفاعلية تستخدم تقنية **SignalR** لتحديث المواعيد والحجوزات فورياً أمام موظفي الاستقبال دون الحاجة لتحديث الصفحة.
-* **إدارة الحالات:** تتبع حالة الحجز (قيد الانتظار، تم الحضور، لم يحضر - No Show، مكتمل).
-* **إحصائيات الأداء اليومي:** مراقبة الأرباح، عدد الحجوزات النشطة، والنسبة المئوية للحضور.
+#### الصفحة الرئيسية الحية (Live Landing Page)
+<div align="center">
+  <img src="images/landing_hero.png" alt="Live Landing Page" width="100%" />
+</div>
 
-#### 3. إدماج الواتساب المؤتمت (WhatsApp Automation)
-* **إرسال تأكيدات فورية:** بمجرد قيام العميل بالحجز، تصله رسالة تلقائية على الواتساب تحتوي على تفاصيل الموعد ورابط الحجز.
-* **التذكير التلقائي بالمواعيد:** نظام خلفي يقوم بمسح الحجوزات القادمة وإرسال رسائل تذكيرية للعملاء قبل موعدهم بفترة محددة (مثلاً قبل 24 ساعة).
-* **قوالب رسائل مخصصة:** لوحة تحكم للـ Super Admin والمستأجرين لتخصيص محتوى الرسائل وقوالب الواتساب لكل حالة.
+#### لوحة التحكم ومراقبة الحجوزات اللحظية (HQ Dashboard)
+<div align="center">
+  <img src="images/dashboard_showcase.png" alt="HQ Dashboard" width="100%" />
+</div>
 
-#### 4. إدارة المستأجرين (Multi-Tenancy)
-* **فصل كامل للبيانات:** كل نشاط تجاري (Tenant) له قاعدة بياناته المستقلة وإعداداته الخاصة وشعاره.
-* **إدارة الاشتراكات والخطط:** لوحة تحكم للـ Super Admin لإدارة الاشتراكات الشهرية/السنوية للمستأجرين، وتتبع الفواتير، وتفعيل أو إيقاف الحسابات.
-* **لوحة تحكم موظف الاستقبال:** واجهة مبسطة ومخصصة لموظفي الاستقبال للقيام بعمليات الحجز اليومي السريع بصلاحيات محددة.
+#### شاشات الدخول والتسجيل الفوري (Authentication & Onboarding)
+| تسجيل الدخول (Login) | إنشاء مؤسسة جديدة (Register) |
+| :---: | :---: |
+| <img src="images/login_page.png" alt="Login Page" width="100%" /> | <img src="images/register_page.png" alt="Register Page" width="100%" /> |
 
-#### 5. إدارة الاشتراكات والحزم (Packages & Memberships)
-* **الحزم المسبقة الدفع:** إمكانية شراء العملاء لحزم خدمات (مثلاً 5 جلسات بسعر مخفض) وتتبع استهلاك الجلسات تدريجياً.
-* **إدارة المديونيات والمستحقات:** تتبع المدفوعات الجزئية والمبالغ المتبقية على العملاء.
+#### الهوية البصرية (Brand Identity)
+<div align="center">
+  <img src="images/brand-dark.jpg" alt="E7gezly Brand Identity" width="90%" />
+</div>
 
-#### 6. نظام الـ API والـ Webhooks
-* **الربط الخارجي:** دعم إرسال إشعارات فورية (Webhooks) للأنظمة الخارجية عند إنشاء حجز جديد أو تعديله، مما يتيح ربط المنصة ببرامج المحاسبة أو أنظمة إدارة علاقات العملاء (CRM).
+---
+
+### 🌟 جميع مميزات المنصة
+
+#### 1. نظام الحجز الذكي والروابط المباشرة الآمنة
+* **روابط حجز نظيفة وموثقة (SSL-Compliant URLs):** لكل مؤسسة رابط مباشر وآمن يعمل على جميع الهواتف والشبكات بدون مشاكل شهادات فرعية أو منافذ غير قياسية:
+  * الرابط المباشر: `https://e7gezly.online/Booking/Public/{slug}`
+  * الرابط المختصر للواتساب: `https://e7gezly.online/b/{slug}`
+* **مشاركة عبر QR Code:** توليد فوري لرمز الاستجابة السريعة جاهز للطباعة والتحميل داخل العيادة أو المركز.
+* **تعدد الفروع والخدمات والموظفين:** ربط الخدمات بفروع وموظفين محددين مع تخصيص الأسعار والمدد الزمنية والأيقونات.
+* **إدارة الورديات والإجازات:** تحديد ساعات العمل لكل فرع وموظف مع حظر العطلات الرسمية لمنع تداخل المواعيد.
+* **باني نموذج الحجز المخصص:** تخصيص الحقول الإضافية المطلوبة من العميل أثناء الحجز.
+* **إدارة ذاتية للحجز:** إمكانية الاستعلام عن حالة الموعد، إلغائه، أو إعادة جدولته مباشرة برقم الحجز ورقم الهاتف.
+* **تسجيل مرن:** البريد الإلكتروني اختياري عند إنشاء مؤسسة جديدة مع الاعتماد على رقم الهاتف والتحقق عبر OTP.
+
+#### 2. منظومة العيادات والسجلات الطبية (Medical Clinics & EMR)
+* **لوحة السجلات الطبية (Medical Board):** استعراض جميع المرضى مع بحث فوري بالاسم أو الهاتف.
+* **التشخيص والروشتة الطبية:** تدوين التشخيص والوصفة الطبية لكل زيارة.
+* **الاستشارة السريعة:** تسجيل مواعيد الاستشارة أو إعادة الكشف بضغطة زر.
+* **التاريخ المرضي الكامل:** مراجعة كافة زيارات المريض السابقة وملاحظاته الطبية في مكان واحد.
+
+#### 3. شاشة الانتظار الحية (Live Queue Board)
+* **تحديث لحظي عبر SignalR:** عرض الدور الحالي والقادم أمام العملاء على شاشات صالات الانتظار دون الحاجة لتحديث الصفحة.
+* **شريط إعلانات وعروض ترويجية:** إضافة صور عروض ترويجية وتنبيهات نصية مع التحكم في مدة عرض كل عنصر.
+* **تخصيص لكل فرع:** دعم عرض شاشة مستقلة لكل فرع أو عرض موحد.
+
+#### 4. أتمتة الواتساب وبوابة الإشعارات (WhatsApp Automation)
+* **بوابة واتساب مستقلة:** خدمة Microservice مبنية على Node.js و `whatsapp-web.js` مع طابور إرسال في الخلفية وإعادة محاولة تلقائية.
+* **التحقق عبر OTP:** رموز تحقق فورية لتأمين تسجيل المؤسسات واستعادة كلمة المرور.
+* **تأكيدات وتذكيرات تلقائية:** رسائل تأكيد فورية، تذكيرات قبل الموعد، تنبيهات انتهاء الاشتراك، وتقرير ملخص يومي لأصحاب المؤسسات.
+* **قوالب رسائل مخصصة:** تعديل نصوص الرسائل لكل حدث على مستوى النظام والمؤسسة.
+
+#### 5. قائمة الانتظار الذكية والتسويق (Waitlist & Retargeting)
+* **قائمة الانتظار (Smart Waitlist):** تنبيه العملاء تلقائياً عبر الواتساب فور إلغاء أو توفر موعد في اليوم المطلوب.
+* **إعادة استهداف العملاء الغائبين (Retargeting):** تصفية العملاء حسب مدة الغياب وإرسال حملات واتساب مستهدفة لإعادتهم.
+* **حملات تسويقية جماعية:** أدوات إرسال فردي وجماعي من لوحة المشرف العام.
+
+#### 6. الباقات والعضويات (Packages & Memberships)
+* **حزم الجلسات المسبقة الدفع:** بيع باقات متعددة الجلسات بأسعار مخفضة وربطها بالموظفين/الأطباء.
+* **تتبع الرصيد والمديونيات:** خصم الجلسات تدريجياً ومتابعة المدفوعات الجزئية والمبالغ المتبقية.
+
+#### 7. إدارة العملاء ومكافحة الغياب (CRM & Anti-No-Show)
+* **ملفات عملاء شاملة:** متابعة عدد الزيارات، آخر زيارة، وسجل الحجوزات.
+* **حظر تلقائي لحالات No-Show:** إيقاف الحسابات التي تتجاوز الحد المسموح به من الغياب المتكرر تلقائياً.
+* **التقييمات والمراجعات:** روابط تقييم مباشرة بعد انتهاء الخدمة مع حساب متوسط التقييم لكل مؤسسة.
+
+#### 8. المالية والتقارير وتصدير Excel
+* **لوحة تحكم إحصائية شاملة (HQ Dashboard):** متابعة الإيرادات والحجوزات اليومية والأسبوعية والشهرية.
+* **تقارير تحليلية متقدمة:** أداء الموظفين، تحليلات الباقات، أفضل العملاء، الإلغاءات، حالات عدم الحضور، والتقييمات.
+* **تصدير Excel احترافي (`.xlsx`):** تحميل فوري لتقارير العملاء، الحجوزات، المالية، أداء الموظفين، أفضل العملاء، وسجل التدقيق.
+
+#### 9. تعدد المستأجرين والاشتراكات والصلاحيات (Multi-Tenancy & RBAC)
+* **عزل كامل للبيانات:** مساحة عمل مستقلة وإعدادات وشعار خاص لكل مؤسسة.
+* **لوحة المشرف العام (Super Admin):** إدارة الباقات، مراجعة واعتماد إيصالات الاشتراك، تتبع الإيرادات، إدارة المستخدمين، وسجل التدقيق الشامل (Audit Log).
+* **تطبيق حدود الباقات:** فرض قيود كل خطة اشتراك تلقائياً.
+* **صلاحيات موظفي الاستقبال:** تحديد التبويبات والأدوات المتاحة لكل موظف استقبال بدقة.
+
+#### 10. الهوية المخصصة وتجربة الهواتف (40 Themes & White-Label PWA)
+* **40 تصميماً جاهزاً لصفحة الحجز:** 5 تصميمات أساسية + 35 تصميماً احترافياً (Pro Themes) مع معاينة فورية.
+* **علامة تجارية مخصصة (Custom Branding):** إمكانية إزالة شعار المنصة في الباقات المتقدمة.
+* **تطبيق ويب تقدمي (White-Label PWA):** إمكانية تثبيت صفحة حجز كل مؤسسة كتطبيق على الهاتف بشعارها الخاص.
+* **دعم كامل للعربية (RTL) والإنجليزية (LTR):** واجهة متجاوبة بالكامل مع الهواتف الذكية وهيكلة هوية واضحة أسفل الصفحة دون أي تغطية من زر التأكيد العائم.
+
+#### 11. التكامل الخارجي والأمان (REST API, Webhooks & Security)
+* **REST API v1:** استعلام آمن عن الحجوزات عبر مفتاح API خاص بكل مؤسسة (`API Key`).
+* **Webhooks:** إرسال إشعارات فورية لأنظمة CRM والمحاسبة الخارجية.
+* **حماية متكاملة:** ASP.NET Core Identity، التحقق المستمر من الجلسات، حماية Anti-Forgery، ورؤوس أمان HTTP القياسية.
+
+#### 12. الأداء ومحركات البحث (Performance & SEO)
+* **سرعة فائقة:** استخدام صور **WebP** خفيفة مع أولوية تحميل عالية (`preload` + `fetchpriority="high"`) وحركة مسرّعة بكارت الشاشة بدون أي إزاحة بصرية (`CLS = 0`).
+* **تصدر نتائج البحث (SEO):** هيكلة بيانات غنية `Schema.org @graph` (`WebSite`, `Organization`, `SoftwareApplication`, `FAQPage`) وملف `sitemap.xml` محدّث.
 
 ---
 
 ### 🛠️ البنية البرمجية والتقنيات (Architecture & Tech Stack)
 
-تم بناء المشروع باتباع أفضل المعايير المعمارية لضمان الأمان والسرعة والقدرة على التوسع:
-
-* **Back-End Framework:** ASP.NET Core 8.0 (C#) باستخدام نمط MVC للوحة التحكم الرئيسية و Web API للربط.
-* **Data Access & Migration:** Entity Framework Core مع نظام الـ Migrations لإدارة قواعد البيانات بشكل آلي وسلس.
-* **Real-time Engine:** ASP.NET Core SignalR لإرسال التحديثات اللحظية للوحة المراقبة.
-* **Identity & Security:** ASP.NET Core Identity لإدارة المستخدمين، الجلسات، ونظام الصلاحيات (Role-based Authorization) مع التحقق الأمني المستمر (Security Stamp Validation).
-* **Database:** Microsoft SQL Server.
-* **WhatsApp Gateway:** خدمة مصغرة مستقلة (Microservice) مبنية بـ Node.js باستخدام مكتبة `whatsapp-web.js` لتشغيل متصفح Headless Chromium لتسجيل الدخول الفوري ومحاكاة إرسال الرسائل بأمان.
-* **Containerization & Deployment:** Docker & Docker Compose لتسهيل رفع النظام وتجربته محلياً أو على السيرفرات السحابية بضغطة زر.
-* **Reverse Proxy & SSL:** Nginx Proxy Manager لإدارة النطاقات الفرعية (Subdomains) الخاصة بكل مستأجر وتركيب شهادات SSL تلقائياً عبر Let's Encrypt.
+* **Back-End Framework:** ASP.NET Core 8.0 (C#) MVC & Web API
+* **Data Access:** Entity Framework Core (Code-First Migrations)
+* **Real-time Engine:** ASP.NET Core SignalR
+* **Database:** Microsoft SQL Server
+* **WhatsApp Gateway:** Node.js 20 + Express + `whatsapp-web.js` (Headless Chromium)
+* **Excel Export Engine:** ClosedXML
+* **Deployment & Proxy:** Docker, Docker Compose & Nginx Proxy Manager
 
 ---
 
@@ -66,85 +149,100 @@
 
 ```mermaid
 graph TD
-    A[العميل أو الموظف] -->|إنشاء حجز جديد| B(ASP.NET Core Web App)
-    B -->|حفظ وتحديث البيانات| C[(MS SQL Server)]
-    B -->|تحديث فوري عبر SignalR| D[لوحة التحكم اللحظية - Live Board]
-    B -->|إرسال طلب إرسال رسالة| E(WhatsApp Service - Node.js)
-    E -->|محاكاة واتساب ويب| F[هاتف العميل]
-    B -->|إطلاق تنبيه خارجي| G[Webhooks / الأنظمة الخارجية]
+    A[العميل أو موظف الاستقبال] -->|حجز عبر /b/slug| B(ASP.NET Core 8 Web App)
+    B -->|حفظ مع عزل البيانات| C[(MS SQL Server)]
+    B -->|تحديث فوري عبر SignalR| D[شاشة الانتظار الحية - Live Board]
+    B -->|طابور رسائل بالخلفية| E(WhatsApp Service - Node.js)
+    E -->|تأكيد / تذكير / OTP| F[هاتف العميل والعيادة]
+    B -->|Webhooks / REST API v1| G[الأنظمة الخارجية CRM & ERP]
 ```
 
 ---
 
-### 📷 معرض صور النظام (System Showcase)
+### 🆕 سجل آخر التحديثات
 
-* **لوحة التحكم ومراقبة الحجوزات اللحظية (HQ Dashboard):**
-  ![HQ Dashboard](images/dashboard_showcase.png)
+* **تحسين واجهة الموبايل لصفحة الحجز العام:** تصميم كارد الهوية (`e7gezly • إحجزلي` وتطوير `Minova Enterprise`) ورفعه بمسافات أمان متجاوبة فوق زر التأكيد العائم على الهواتف الذكية.
+* **توحيد روابط الحجز الآمنة والمباشرة:** دعم `/Booking/Public/{slug}` والرابط المختصر `/b/{slug}` بشهادة SSL الرئيسية دون مشاكل النطاقات الفرعية أو البورتات الإضافية.
+* **تحسين الأداء وSEO:** التحول لصور WebP مع `preload` وإضافة هيكلة بيانات `Schema.org @graph` وتحديث `sitemap.xml`.
+* **تبسيط التسجيل:** جعل البريد الإلكتروني اختيارياً عند تسجيل المؤسسات الجديدة.
 
 ---
 
 <a name="english-version"></a>
 ## 🇺🇸 English Version
 
-**ReservSaaS (E7gezly.online)** is a comprehensive cloud-based Software-as-a-Service (SaaS) platform designed for managing bookings, schedules, customers, and staff for various business sectors (such as beauty salons, medical clinics, sports venues, and spa centers). The platform features dynamic real-time dashboards and seamless WhatsApp automation for automated customer notifications and reminders.
+**E7gezly.online (ReservSaaS)** is a comprehensive cloud-based Software-as-a-Service (SaaS) platform for managing online bookings, medical clinics, live waiting room queues, customers, and automated WhatsApp notifications across business sectors (medical clinics, beauty salons, spas, sports venues, and service centers).
 
-> 🔒 **Security Notice:** This repository is dedicated to project documentation, architectural overview, and feature showcase. The proprietary source code is excluded to protect intellectual property.
-
----
-
-### 🌟 Key Features
-
-#### 1. Flexible & Smart Booking System
-* **Multi-Branch & Service Support:** Full support for businesses with multiple locations. Services can be linked to specific branches, with custom pricing and durations.
-* **Staff Scheduling & Shifts:** Allocate bookings to available staff members based on their specialties and daily working hours.
-* **Leaves & Holiday Management:** Lock specific dates or public holidays for staff or branches to avoid booking overlaps.
-
-#### 2. Live Board & Receptionist Dashboard
-* **Real-Time Updates:** Powered by **SignalR**, the booking board updates live for receptionists instantly without page reloads.
-* **Status Tracking:** Easily track booking states (Pending, Attended, No Show, Completed).
-* **Daily Performance Metrics:** Monitor revenue, active bookings count, and customer attendance rates.
-
-#### 3. Automated WhatsApp Integration
-* **Instant Confirmation Messages:** Customers receive immediate WhatsApp notifications with booking details and reservation links upon booking creation.
-* **Automated Reminders:** Background cron jobs scan upcoming reservations and send custom reminder messages (e.g., 24 hours prior to the appointment).
-* **Custom Templates:** Super Admins and Tenants can define custom templates and messages for each status change.
-
-#### 4. Multi-Tenant SaaS Engine
-* **Data Isolation:** Each business tenant has its own isolated data workspace, configurations, and brand styling.
-* **Subscription & Plan Management:** A comprehensive Super Admin panel to manage monthly/yearly tenant subscriptions, billing receipts, and account activations.
-* **Role-Based Authorization:** Secure access levels separating Super Admins, Tenant Admins, Staff, and Receptionists.
-
-#### 5. Packages & Memberships
-* **Prepaid Packages:** Allows customers to buy bundles of services (e.g., 5 sessions at a discounted price) and decrement their balance progressively.
-* **Debt & Outstanding Payments Tracker:** Track partial payments and remaining balances per customer.
-
-#### 6. Webhooks & API Integration
-* **External Integrations:** Trigger secure HTTPS webhooks when bookings are created, updated, or cancelled, enabling integration with accounting packages or CRMs.
+> 🔒 **Security Notice:** This public repository showcases project documentation, architecture, visuals, and features. Proprietary source code is excluded to protect intellectual property.
 
 ---
 
-### 🛠️ Architecture & Tech Stack
+### 🌟 Complete Feature Overview
 
-Designed and built following modern patterns for high availability, security, and scalability:
+#### 1. Smart Booking & Clean Direct SSL Links
+* **SSL-Compliant URLs:** Every business gets safe, direct links (`/Booking/Public/{slug}` and short link `/b/{slug}`) plus instant downloadable/printable **QR Codes**—zero wildcard SSL or custom port issues.
+* **Multi-Branch, Service & Staff Scheduling:** Link services to branches and specialists with custom pricing, durations, working shifts, and holiday lockouts.
+* **Custom Booking Form Builder:** Configure custom fields shown during booking.
+* **Self-Service Booking Management:** Customers can check status, cancel, or reschedule using their booking number and phone.
+* **Streamlined Onboarding:** Optional email registration powered by phone & OTP verification.
 
-* **Back-End Framework:** ASP.NET Core 8.0 (C#) MVC & Web API.
-* **Data Access:** Entity Framework Core with code-first migrations.
-* **Real-Time engine:** ASP.NET Core SignalR.
-* **Identity & Security:** ASP.NET Core Identity with custom Security Stamp Validation for real-time session termination.
-* **Database:** Microsoft SQL Server.
-* **WhatsApp Gateway:** A standalone Node.js microservice utilizing `whatsapp-web.js` running headless Chromium to authenticate and send WhatsApp notifications securely.
-* **Containerization:** Docker & Docker Compose for rapid production deployment.
-* **Reverse Proxy:** Nginx Proxy Manager managing dynamic tenant subdomains and automatic SSL provisioning via Let's Encrypt.
+#### 2. Medical Clinics & Electronic Medical Records (EMR)
+* **Medical Board:** Searchable patient dashboard by name or phone.
+* **Diagnoses & Prescriptions:** Save clinical notes and prescriptions per appointment.
+* **Quick Consultations & Patient History:** One-click follow-up consultations and full visit timelines.
+
+#### 3. Real-Time Live Queue Board
+* **SignalR Live Updates:** Waiting room TV display updates instantly with zero reloads.
+* **Ticker & Promotional Offers:** Custom notification ticker and rotating offer banners with configurable display durations.
+
+#### 4. Automated WhatsApp Gateway
+* **Standalone Node.js Microservice:** Powered by `whatsapp-web.js` with a persistent background retry queue.
+* **OTP & Automated Messaging:** Instant confirmations, appointment reminders, subscription alerts, daily summary reports, registration/password-reset OTPs, and fully customizable templates.
+
+#### 5. Smart Waitlist & Retargeting Marketing
+* **Waitlist Automation:** Automatically notifies waitlisted customers via WhatsApp when slots open up.
+* **Customer Retargeting:** Filter absent customers by days since last visit and launch targeted WhatsApp campaigns.
+
+#### 6. Packages & Memberships
+* **Prepaid Bundles:** Sell discounted multi-session packages linked to specific staff members.
+* **Balance & Debt Tracking:** Track session consumption, partial payments, and remaining balances.
+
+#### 7. CRM & Anti-No-Show Protection
+* **Customer Profiles & Reviews:** Visit history, completed bookings, and post-appointment rating links.
+* **Auto-Block No-Shows:** Automatically blocks repeat no-show accounts based on configurable limits.
+
+#### 8. Finance, Analytics & Excel Exports
+* **HQ Dashboard & Reports:** Revenue tracking, staff performance, package analytics, top customers, cancellations, no-shows, and reviews.
+* **ClosedXML `.xlsx` Exports:** One-click Excel downloads for customers, bookings, finances, staff performance, top customers, and audit logs.
+
+#### 9. Multi-Tenancy, Subscriptions & RBAC
+* **Complete Tenant Isolation:** Dedicated workspaces, configurations, and brand identities.
+* **Super Admin Console:** Subscription plans, payment receipt approval/rejection, revenue tracking, system admins, global settings, and full audit logging.
+* **Granular Receptionist Permissions:** Customize visible tabs and access per receptionist account.
+
+#### 10. White-Label, 40 Themes & Mobile PWA
+* **40 Booking Page Themes:** 5 Basic + 35 Pro themes with live preview and optional custom branding (removes platform badge).
+* **White-Label PWA:** Installable tenant-branded web apps with custom manifests and service workers.
+* **Bilingual RTL/LTR & Mobile Polish:** Full Arabic and English experience with safe-area-aware responsive footer branding above floating mobile action bars.
+
+#### 11. REST API v1, Webhooks & Security
+* **API Key Protected REST API v1 & Webhooks:** Integrate bookings with external CRM/ERP/accounting systems.
+* **Enterprise Security:** ASP.NET Core Identity, Security Stamp validation, anti-forgery protection, and strict HTTP security headers.
+
+#### 12. Performance & SEO
+* **Next-Gen WebP & Zero CLS:** Preloaded hero/logo WebP assets and GPU-accelerated animations.
+* **Rich SEO Markup:** `Schema.org @graph` (`WebSite`, `Organization`, `SoftwareApplication`, `FAQPage`) and up-to-date `sitemap.xml`.
 
 ---
 
-### 📷 System Showcase
-
-* **SaaS Live Dashboard & Receptionist Board (HQ Dashboard):**
-  ![HQ Dashboard](images/dashboard_showcase.png)
+### 🆕 Recent Updates
+* **Mobile Footer Branding Polish:** Elevated the `e7gezly • إحجزلي` and `Minova Enterprise` glassmorphism branding card above the floating mobile confirm button with `env(safe-area-inset-bottom)`.
+* **Clean Direct SSL Booking URLs:** Standardized `/Booking/Public/{slug}` and `/b/{slug}` routes to eliminate custom port leaks and subdomain SSL issues.
+* **Performance & SEO Upgrade:** WebP assets with high-priority preloads, `Schema.org @graph`, and refreshed `sitemap.xml`.
+* **Optional Email Registration:** Simplified onboarding by making email optional during tenant signup.
 
 ---
 
 ### 📞 Contact & Inquiries
-
-For project inquiries, SaaS business setups, or system customization, feel free to reach out via GitHub or through our landing page.
+* **Official Platform:** [https://e7gezly.online](https://e7gezly.online)
+* **Developed by:** [Minova Enterprise](https://minovaenterprise.com)
