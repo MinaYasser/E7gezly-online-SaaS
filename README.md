@@ -4,6 +4,7 @@
   <h1>📅 إحجزلي | E7gezly.online (ReservSaaS)</h1>
   <p><strong>منصة سحابية متكاملة (SaaS) لإدارة الحجوزات، العيادات، قوائم الانتظار، وأتمتة الواتساب</strong></p>
   <p><em>All-in-One Cloud SaaS Platform for Smart Bookings, Clinics, Live Queues & WhatsApp Automation</em></p>
+  <p>تم التطوير بواسطة <a href="https://minovaenterprise.com/"><strong>Minova Enterprise</strong></a> · Built by <a href="https://minovaenterprise.com/"><strong>Minova Enterprise</strong></a></p>
 
   <p>
     <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8.0" />
@@ -129,7 +130,7 @@
 
 #### 12. الأداء ومحركات البحث (Performance & SEO)
 * **سرعة فائقة:** استخدام صور **WebP** خفيفة مع أولوية تحميل عالية (`preload` + `fetchpriority="high"`) وحركة مسرّعة بكارت الشاشة بدون أي إزاحة بصرية (`CLS = 0`).
-* **تصدر نتائج البحث (SEO):** هيكلة بيانات غنية `Schema.org @graph` (`WebSite`, `Organization`, `SoftwareApplication`, `FAQPage`) وملف `sitemap.xml` محدّث.
+* **تصدر نتائج البحث (SEO):** هيكلة بيانات غنية `Schema.org @graph` (`WebSite`, `Organization` لـ E7gezly و **[Minova Enterprise](https://minovaenterprise.com/)**, `SoftwareApplication`, `FAQPage`)، ووسوم `author`/`creator`/`publisher`، وملف `humans.txt` و `sitemap.xml` محدّث.
 
 ---
 
@@ -161,6 +162,7 @@ graph TD
 
 ### 🆕 سجل آخر التحديثات
 
+* **توحيد حقوق التطوير وإسناد الـ SEO لشركة Minova Enterprise:** ربط كافة صفحات المنصة، الـ Footer، وسوم الـ Meta، وهيكلة `Schema.org @graph`، وملفات `humans.txt` و `manifest.json` بالموقع الرسمي لـ **[Minova Enterprise](https://minovaenterprise.com/)**.
 * **تحسين واجهة الموبايل لصفحة الحجز العام:** تصميم كارد الهوية (`e7gezly • إحجزلي` وتطوير `Minova Enterprise`) ورفعه بمسافات أمان متجاوبة فوق زر التأكيد العائم على الهواتف الذكية.
 * **توحيد روابط الحجز الآمنة والمباشرة:** دعم `/Booking/Public/{slug}` والرابط المختصر `/b/{slug}` بشهادة SSL الرئيسية دون مشاكل النطاقات الفرعية أو البورتات الإضافية.
 * **تحسين الأداء وSEO:** التحول لصور WebP مع `preload` وإضافة هيكلة بيانات `Schema.org @graph` وتحديث `sitemap.xml`.
@@ -236,6 +238,7 @@ graph TD
 ---
 
 ### 🆕 Recent Updates
+* **Site-Wide Minova Enterprise Attribution & SEO:** Unified authorship and credits across all views, footers, SEO meta tags, `Schema.org @graph` (`creator`/`author`/`publisher`/`parentOrganization`), `humans.txt`, `manifest.json`, and `sitemap.xml` pointing to **[Minova Enterprise](https://minovaenterprise.com/)**.
 * **Mobile Footer Branding Polish:** Elevated the `e7gezly • إحجزلي` and `Minova Enterprise` glassmorphism branding card above the floating mobile confirm button with `env(safe-area-inset-bottom)`.
 * **Clean Direct SSL Booking URLs:** Standardized `/Booking/Public/{slug}` and `/b/{slug}` routes to eliminate custom port leaks and subdomain SSL issues.
 * **Performance & SEO Upgrade:** WebP assets with high-priority preloads, `Schema.org @graph`, and refreshed `sitemap.xml`.
@@ -244,5 +247,5 @@ graph TD
 ---
 
 ### 📞 Contact & Inquiries
-* **Official Platform:** [https://e7gezly.online](https://e7gezly.online)
-* **Developed by:** [Minova Enterprise](https://minovaenterprise.com)
+* **Official Platform:** [https://e7gezly.online/](https://e7gezly.online/)
+* **Developed by:** [Minova Enterprise](https://minovaenterprise.com/)
